@@ -1,4 +1,8 @@
+<div align="center">
+
 # Dokumentacja Projektu: Quikz
+
+</div>
 
 ## 1. Charakterystyka oprogramowania
 ### a. Nazwa skrócona: Quikz
