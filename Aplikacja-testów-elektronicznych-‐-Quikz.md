@@ -131,4 +131,16 @@ Quikz to aplikacja umożliwiająca tworzenie, zarządzanie i rozwiązywanie test
 **Uwagi:** Pytanie zostało pomyślnie dodane do quizu. Użytkownik mógł dodać kolejne pytania bez problemów.
 
 ### Scenariusz 5: Rozwiązywanie quizu
-**Cel:** Upewnić się,
+**Cel:** Upewnić się, że użytkownicy mogą rozwiązywać quizy.
+
+1. Przejdź na stronę wyboru quizu (/quiz/).
+2. Wybierz quiz i kliknij przycisk "Start Test".
+3. Odpowiedz na wszystkie pytania w quizie.
+4. Kliknij przycisk "Save Answer" po każdym pytaniu.
+5. Po ukończeniu quizu sprawdź, czy wynik quizu jest poprawnie wyświetlany na stronie wyników (/quiz-result/).
+
+**Wynik:** Test zakończony sukcesem.
+
+**Uwagi:** Użytkownik mógł pomyślnie rozwiązać quiz, odpowiedzi były zapisywane poprawnie, a wynik quizu został wyświetlony zgodnie z oczekiwaniami.
+
+Wszystkie scenariusze testowe zakończyły się sukcesem. Aplikacja działa zgodnie z oczekiwaniami, umożliwiając użytkownikom rejestrację, logowanie, tworzenie quizów, dodawanie pytań oraz rozwiązywanie quizów. Wyniki testów potwierdzają poprawność działania głównych funkcjonalności aplikacji.
