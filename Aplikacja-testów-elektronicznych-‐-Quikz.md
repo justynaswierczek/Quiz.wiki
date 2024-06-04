@@ -11,12 +11,12 @@
 Quikz to aplikacja umożliwiająca tworzenie, zarządzanie i rozwiązywanie testów online. Celem aplikacji jest ułatwienie przeprowadzania testów edukacyjnych oraz gromadzenie wyników w jednym miejscu.
 
 ## 2. Prawa autorskie
-#### a. Autorzy: 
+### a. Autorzy: 
 - Wiktor Granica
 - Justyna Świerczek
 - Zosia Wrzesińska
 
-#### b. Warunki licencyjne do oprogramowania wytworzonego przez grupę:
+### b. Warunki licencyjne do oprogramowania wytworzonego przez grupę:
 ## 3. Specyfikacja wymagań
 [Szczegóły specyfikacji wymagań](https://docs.google.com/spreadsheets/d/1J5iCbX3wCgOLaNyoT92m5csPZyLvqLQ1HZ3oPWr3AqE/edit#gid=1825613396)
 
