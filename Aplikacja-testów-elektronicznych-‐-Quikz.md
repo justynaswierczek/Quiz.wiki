@@ -49,7 +49,6 @@ SOFTWARE.
 | 2.B  | Tworzenie testów elektronicznych           | Umożliwienie użytkownikowi tworzenia nowych testów.                                           | Wymagane   | Funkcjonalne  |
 | 2.C  | Dodawanie pytań do testów elektronicznych  | Pozwolenie użytkownikowi na dodawanie pytań do istniejących testów.                           | Przydatne  | Funkcjonalne  |
 | 2.D  | Przeglądanie innych quizów                 | Umożliwienie użytkownikowi przeglądania innych dostępnych quizów.                             | Przydatne  | Funkcjonalne  |
-| 2.E  | Usuwanie quizów                            | Zapewnienie możliwości usuwania przez użytkownika stworzonych quizów.                         | Opcjonalne | Funkcjonalne  |
 | 3.A  | Zapisywanie odpowiedzi użytkownika         | Zapewnienie możliwości zapisywania odpowiedzi użytkownika w trakcie testu.                    | Wymagane   | Funkcjonalne  |
 | 3.B  | Powrót do poprzednich pytań                | Umożliwienie użytkownikowi powrotu do poprzednich pytań podczas testu.                        | Przydatne  | Funkcjonalne  |
 | 3.C  | Przeglądanie wyników użytkownika           | Umożliwienie użytkownikowi przeglądania swoich wyników z testów.                              | Przydatne  | Funkcjonalne  |
