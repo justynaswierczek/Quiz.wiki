@@ -1,6 +1,6 @@
 <div align="center">
 
-# Dokumentacja Projektu: Quikz
+# Dokumentacja Projektu Quikz
 
 </div>
 
