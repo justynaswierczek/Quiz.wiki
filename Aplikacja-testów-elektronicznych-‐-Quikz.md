@@ -39,7 +39,22 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ## 3. Specyfikacja wymagań
-[Szczegóły specyfikacji wymagań](https://docs.google.com/spreadsheets/d/1J5iCbX3wCgOLaNyoT92m5csPZyLvqLQ1HZ3oPWr3AqE/edit#gid=1825613396)
+| ID   | Nazwa                                      | Opis                                                                                          | Priorytet  | Kategoria     |
+|------|--------------------------------------------|-----------------------------------------------------------------------------------------------|------------|---------------|
+| 1.A  | Rejestracja i logowanie użytkownika        | Umożliwienie użytkownikowi zarejestrowania się i zalogowania w systemie.                      | Wymagane   | Funkcjonalne  |
+| 1.B  | Weryfikacja danych użytkownika             | Weryfikacja poprawności wprowadzonych danych podczas rejestracji.                             | Wymagane   | Funkcjonalne  |
+| 1.C  | Resetowanie hasła użytkownika              | Zapewnienie możliwości zresetowania zapomnianego hasła przez użytkownika.                      | Opcjonalne | Funkcjonalne  |
+| 1.D  | Wylogowanie użytkownika                    | Umożliwienie użytkownikowi wylogowania się z systemu.                                         | Wymagane   | Funkcjonalne  |
+| 2.A  | Rozpoczęcie testów elektronicznych         | Zapewnienie użytkownikowi możliwości rozpoczęcia testów.                                      | Wymagane   | Funkcjonalne  |
+| 2.B  | Tworzenie testów elektronicznych           | Umożliwienie użytkownikowi tworzenia nowych testów.                                           | Wymagane   | Funkcjonalne  |
+| 2.C  | Dodawanie pytań do testów elektronicznych  | Pozwolenie użytkownikowi na dodawanie pytań do istniejących testów.                           | Przydatne  | Funkcjonalne  |
+| 2.D  | Przeglądanie innych quizów                 | Umożliwienie użytkownikowi przeglądania innych dostępnych quizów.                             | Przydatne  | Funkcjonalne  |
+| 2.E  | Usuwanie quizów                            | Zapewnienie możliwości usuwania przez użytkownika stworzonych quizów.                         | Opcjonalne | Funkcjonalne  |
+| 3.A  | Zapisywanie odpowiedzi użytkownika         | Zapewnienie możliwości zapisywania odpowiedzi użytkownika w trakcie testu.                    | Wymagane   | Funkcjonalne  |
+| 3.B  | Powrót do poprzednich pytań                | Umożliwienie użytkownikowi powrotu do poprzednich pytań podczas testu.                        | Przydatne  | Funkcjonalne  |
+| 3.C  | Przeglądanie wyników użytkownika           | Umożliwienie użytkownikowi przeglądania swoich wyników z testów.                              | Przydatne  | Funkcjonalne  |
+| 4.A  | Założenie i przyłączenie bazy danych       | Utworzenie bazy danych i jej integracja z projektem.                                          | Wymagane   | Niefunkcjonalne|
+| 4.B  | Dostosowanie bazy danych                   | Dostosowanie struktury bazy danych pod potrzeby i wymagania projektu.                         | Wymagane   | Niefunkcjonalne|
 
 ## 4. Architektura systemu/oprogramowania
 ### a. Architektura rozwoju - stos technologiczny
