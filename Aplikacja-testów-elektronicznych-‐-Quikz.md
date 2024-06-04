@@ -1,15 +1,134 @@
 # Dokumentacja Projektu: Quikz
 
 ## 1. Charakterystyka oprogramowania
-### a. Nazwa skrócona: Quikz
-### b. Nazwa pełna: Aplikacja testów elektronicznych - Quikz
-### c. Krótki opis ze wskazaniem celów:
+#### a. Nazwa skrócona: Quikz
+#### b. Nazwa pełna: Aplikacja testów elektronicznych - Quikz
+#### c. Krótki opis ze wskazaniem celów:
 Quikz to aplikacja umożliwiająca tworzenie, zarządzanie i rozwiązywanie testów online. Celem aplikacji jest ułatwienie przeprowadzania testów edukacyjnych oraz gromadzenie wyników w jednym miejscu.
 
 ## 2. Prawa autorskie
-### a. Autorzy: 
+#### a. Autorzy: 
 - Wiktor Granica
 - Justyna Świerczek
 - Zosia Wrzesińska
 
-### b. Warunki licencyjne do oprogramowania wytworzonego przez grupę:
+#### b. Warunki licencyjne do oprogramowania wytworzonego przez grupę:
+## 3. Specyfikacja wymagań
+[Szczegóły specyfikacji wymagań](https://docs.google.com/spreadsheets/d/1J5iCbX3wCgOLaNyoT92m5csPZyLvqLQ1HZ3oPWr3AqE/edit#gid=1825613396)
+
+## 4. Architektura systemu/oprogramowania
+### a. Architektura rozwoju - stos technologiczny
+
+- **Python**:
+  - Wszechstronny, wysokopoziomowy język programowania.
+  - Znany z prostoty i czytelności składni.
+  - Używany w różnych dziedzinach, od aplikacji webowych po analizę danych.
+
+- **Pycharm**:
+  - Zaawansowane zintegrowane środowisko programistyczne (IDE) dla Pythona.
+  - Oferuje automatyczne uzupełnianie kodu, debugowanie, kontrolę wersji.
+  - Wsparcie dla frameworków webowych jak Django.
+
+- **GitHub**:
+  - Platforma hostingowa dla projektów programistycznych używająca Git.
+  - Umożliwia współpracę między programistami, śledzenie zmian w kodzie.
+  - Zarządzanie wersjami i hostowanie kodu źródłowego.
+
+- **Django**:
+  - Wysokopoziomowy framework webowy napisany w Pythonie.
+  - Szybkie tworzenie bezpiecznych i skalowalnych aplikacji webowych.
+  - Oferuje wbudowane rozwiązania dla zarządzania użytkownikami, sesjami, formularzami.
+
+- **Frontend**:
+  - **HTML**:
+    - Podstawowy język do tworzenia struktur stron internetowych.
+    - Definiowanie elementów jak nagłówki, akapity, linki, obrazy.
+  - **CSS**:
+    - Język do opisywania wyglądu i formatowania dokumentów HTML.
+    - Stylizacja stron internetowych poprzez kolory, czcionki, układ.
+
+- **Biblioteki i narzędzia**:
+  - **Bootstrap**:
+    - Popularny framework CSS.
+    - Tworzenie responsywnych i estetycznych stron internetowych.
+    - Gotowe komponenty jak przyciski, formularze, nawigacja.
+  - **FontAwesome**:
+    - Biblioteka skalowalnych ikon wektorowych.
+    - Łatwe do integracji z aplikacjami webowymi.
+    - Stylizowane za pomocą CSS.
+  - **FaunaDB**:
+    - Nowoczesna baza danych NoSQL o architekturze serverless.
+    - Globalna replikacja, wysoka dostępność, obsługa transakcji ACID.
+    - Łatwa do skalowania i zarządzania bez potrzeby administrowania serwerami.
+  - **pytz**:
+    - Biblioteka Pythona do obsługi stref czasowych.
+    - Konwersja dat i czasów między różnymi strefami czasowymi.
+    - Przydatna w aplikacjach obsługujących użytkowników z różnych części świata.
+  - **hashlib**:
+    - Wbudowana w Python biblioteka do kryptograficznych funkcji hashujących.
+    - Tworzenie bezpiecznych skrótów (hashy) dla danych.
+    - Kluczowa dla bezpieczeństwa w aplikacjach webowych.
+
+### b. Architektura uruchomieniowa - stos technologiczny
+
+- **FaunaDB**:
+  - Nowoczesna baza danych NoSQL o architekturze serverless.
+  - Globalna replikacja, wysoka dostępność, obsługa transakcji ACID.
+  - Łatwa do skalowania i zarządzania bez potrzeby administrowania serwerami.
+
+## 5. Testy
+
+### Scenariusz 1: Rejestracja nowego użytkownika
+**Cel:** Upewnić się, że nowi użytkownicy mogą pomyślnie zarejestrować się na stronie.
+
+1. Przejdź na stronę rejestracji (/register/).
+2. Wprowadź unikalną nazwę użytkownika.
+3. Wprowadź prawidłowy adres e-mail.
+4. Wprowadź silne hasło.
+5. Kliknij przycisk "Register".
+6. Sprawdź, czy użytkownik został przekierowany na stronę logowania i czy wyświetlony jest komunikat potwierdzający rejestrację.
+
+**Wynik:** Test zakończony sukcesem.
+
+**Uwagi:** Użytkownik został pomyślnie zarejestrowany i przekierowany na stronę logowania. Komunikat potwierdzający rejestrację wyświetlił się poprawnie.
+
+### Scenariusz 2: Logowanie użytkownika
+**Cel:** Upewnić się, że zarejestrowani użytkownicy mogą się zalogować.
+
+1. Przejdź na stronę logowania (/login/).
+2. Wprowadź poprawną nazwę użytkownika i hasło.
+3. Kliknij przycisk "Sign in".
+4. Sprawdź, czy użytkownik został przekierowany na stronę panelu użytkownika (/dashboard/) i czy wyświetlono odpowiednie powitanie.
+
+**Wynik:** Test zakończony sukcesem.
+
+**Uwagi:** Użytkownik został pomyślnie zalogowany i przekierowany na stronę panelu użytkownika. Wyświetlono odpowiednie powitanie.
+
+### Scenariusz 3: Tworzenie nowego quizu
+**Cel:** Upewnić się, że użytkownicy mogą tworzyć nowe quizy.
+
+1. Zaloguj się na konto użytkownika.
+2. Przejdź na stronę tworzenia quizu (/create-quiz/).
+3. Wprowadź nazwę quizu, opis oraz liczbę pytań.
+4. Kliknij przycisk "Create Quiz".
+5. Sprawdź, czy quiz został pomyślnie utworzony i czy użytkownik został przekierowany na stronę dodawania pytań (/create-questions/).
+
+**Wynik:** Test zakończony sukcesem.
+
+**Uwagi:** Quiz został pomyślnie utworzony i użytkownik został przekierowany na stronę dodawania pytań.
+
+### Scenariusz 4: Dodawanie pytań do quizu
+**Cel:** Upewnić się, że użytkownicy mogą dodawać pytania do quizów.
+
+1. Przejdź na stronę dodawania pytań (/create-questions/).
+2. Wybierz quiz z listy rozwijanej.
+3. Wprowadź pytanie oraz cztery możliwe odpowiedzi, w tym prawidłową.
+4. Kliknij przycisk "Create Question".
+5. Sprawdź, czy pytanie zostało pomyślnie dodane i czy użytkownik może dodać kolejne pytania.
+
+**Wynik:** Test zakończony sukcesem.
+
+**Uwagi:** Pytanie zostało pomyślnie dodane do quizu. Użytkownik mógł dodać kolejne pytania bez problemów.
+
+### Scenariusz 5: Rozwiązywanie quizu
+**Cel:** Upewnić się,
