@@ -8,7 +8,7 @@
 ### a. Nazwa skrócona: Quikz
 ### b. Nazwa pełna: Aplikacja testów elektronicznych - Quikz
 ### c. Krótki opis ze wskazaniem celów:
-Quikz to aplikacja umożliwiająca tworzenie, zarządzanie i rozwiązywanie testów online. Celem aplikacji jest ułatwienie przeprowadzania testów edukacyjnych oraz gromadzenie wyników w jednym miejscu.
+Quikz to aplikacja umożliwiająca tworzenie, zarządzanie i rozwiązywanie testów online. Celem aplikacji jest ułatwienie procesu tworzenia i przeprowadzania testów, zapewniając użytkownikom narzędzia do łatwego tworzenia pytań, zarządzania testami oraz przeglądania wyników.
 
 ## 2. Prawa autorskie
 ### a. Autorzy: 
