@@ -14,7 +14,7 @@ Quikz to aplikacja umożliwiająca tworzenie, zarządzanie i rozwiązywanie test
 ### a. Autorzy: 
 - Wiktor Granica
 - Justyna Świerczek
-- Zosia Wrzesińska
+- Zofia Wrzesińska
 
 ### b. Warunki licencyjne do oprogramowania:
 MIT License
