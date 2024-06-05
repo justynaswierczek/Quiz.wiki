@@ -50,8 +50,6 @@ SOFTWARE.
 | 3.A  | Zapisywanie odpowiedzi użytkownika         | Zapewnienie możliwości zapisywania odpowiedzi użytkownika w trakcie testu.                    | Wymagane   | Funkcjonalne  |
 | 3.B  | Powrót do poprzednich pytań                | Umożliwienie użytkownikowi powrotu do poprzednich pytań podczas testu.                        | Przydatne  | Funkcjonalne  |
 | 3.C  | Przeglądanie wyników użytkownika           | Umożliwienie użytkownikowi przeglądania swoich wyników z testów.                              | Przydatne  | Funkcjonalne  |
-| 4.A  | Założenie i przyłączenie bazy danych       | Utworzenie bazy danych i jej integracja z projektem.                                          | Wymagane   | Niefunkcjonalne|
-| 4.B  | Dostosowanie bazy danych                   | Dostosowanie struktury bazy danych pod potrzeby i wymagania projektu.                         | Wymagane   | Niefunkcjonalne|
 
 ## 4. Architektura systemu/oprogramowania
 ### a. Architektura rozwoju - stos technologiczny
