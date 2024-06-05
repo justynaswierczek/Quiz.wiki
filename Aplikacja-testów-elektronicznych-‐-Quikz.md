@@ -103,12 +103,12 @@ SOFTWARE.
     - Globalna replikacja, wysoka dostępność, obsługa transakcji ACID.
     - Łatwa do skalowania i zarządzania bez potrzeby administrowania serwerami.
 
-  - **pytz**:
+  - **Pytz**:
     - Biblioteka Pythona do obsługi stref czasowych.
     - Konwersja dat i czasów między różnymi strefami czasowymi.
     - Przydatna w aplikacjach obsługujących użytkowników z różnych części świata.
 
-  - **hashlib**:
+  - **Hashlib**:
     - Wbudowana w Python biblioteka do kryptograficznych funkcji hashujących.
     - Tworzenie bezpiecznych skrótów (hashy) dla danych.
     - Kluczowa dla bezpieczeństwa w aplikacjach webowych.
