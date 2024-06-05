@@ -58,11 +58,6 @@ SOFTWARE.
 ## 4. Architektura systemu/oprogramowania
 ### a. Architektura rozwoju - stos technologiczny
 
-- **Python**:
-  - Wszechstronny, wysokopoziomowy język programowania.
-  - Znany z prostoty i czytelności składni.
-  - Używany w różnych dziedzinach, od aplikacji webowych po analizę danych.
-
 - **Pycharm**:
   - Zaawansowane zintegrowane środowisko programistyczne (IDE) dla Pythona.
   - Oferuje automatyczne uzupełnianie kodu, debugowanie, kontrolę wersji.
@@ -73,12 +68,16 @@ SOFTWARE.
   - Umożliwia współpracę między programistami, śledzenie zmian w kodzie.
   - Zarządzanie wersjami i hostowanie kodu źródłowego.
 
+- **Python**:
+  - Wszechstronny, wysokopoziomowy język programowania.
+  - Znany z prostoty i czytelności składni.
+  - Używany w różnych dziedzinach, od aplikacji webowych po analizę danych.
+
 - **Django**:
   - Wysokopoziomowy framework webowy napisany w Pythonie.
   - Szybkie tworzenie bezpiecznych i skalowalnych aplikacji webowych.
   - Oferuje wbudowane rozwiązania dla zarządzania użytkownikami, sesjami, formularzami.
 
-- **Frontend**:
   - **HTML**:
     - Podstawowy język do tworzenia struktur stron internetowych.
     - Definiowanie elementów jak nagłówki, akapity, linki, obrazy.
