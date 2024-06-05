@@ -78,30 +78,36 @@ SOFTWARE.
   - Szybkie tworzenie bezpiecznych i skalowalnych aplikacji webowych.
   - Oferuje wbudowane rozwiązania dla zarządzania użytkownikami, sesjami, formularzami.
 
-  - **HTML**:
-    - Podstawowy język do tworzenia struktur stron internetowych.
-    - Definiowanie elementów jak nagłówki, akapity, linki, obrazy.
-  - **CSS**:
-    - Język do opisywania wyglądu i formatowania dokumentów HTML.
-    - Stylizacja stron internetowych poprzez kolory, czcionki, układ.
+- **HTML**:
+  - Podstawowy język do tworzenia struktur stron internetowych.
+  - Definiowanie elementów jak nagłówki, akapity, linki, obrazy.
+
+- **CSS**:
+  - Język do opisywania wyglądu i formatowania dokumentów HTML.
+  - Stylizacja stron internetowych poprzez kolory, czcionki, układ.
 
 - **Biblioteki i narzędzia**:
+
   - **Bootstrap**:
     - Popularny framework CSS.
     - Tworzenie responsywnych i estetycznych stron internetowych.
     - Gotowe komponenty jak przyciski, formularze, nawigacja.
+
   - **FontAwesome**:
     - Biblioteka skalowalnych ikon wektorowych.
     - Łatwe do integracji z aplikacjami webowymi.
     - Stylizowane za pomocą CSS.
+
   - **FaunaDB**:
     - Nowoczesna baza danych NoSQL o architekturze serverless.
     - Globalna replikacja, wysoka dostępność, obsługa transakcji ACID.
     - Łatwa do skalowania i zarządzania bez potrzeby administrowania serwerami.
+
   - **pytz**:
     - Biblioteka Pythona do obsługi stref czasowych.
     - Konwersja dat i czasów między różnymi strefami czasowymi.
     - Przydatna w aplikacjach obsługujących użytkowników z różnych części świata.
+
   - **hashlib**:
     - Wbudowana w Python biblioteka do kryptograficznych funkcji hashujących.
     - Tworzenie bezpiecznych skrótów (hashy) dla danych.
