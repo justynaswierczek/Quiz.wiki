@@ -183,3 +183,115 @@ SOFTWARE.
 **Uwagi:** Użytkownik mógł pomyślnie rozwiązać quiz, odpowiedzi były zapisywane poprawnie, a wynik quizu został wyświetlony zgodnie z oczekiwaniami.
 
 Wszystkie scenariusze testowe zakończyły się sukcesem. Aplikacja działa zgodnie z oczekiwaniami, umożliwiając użytkownikom rejestrację, logowanie, tworzenie quizów, dodawanie pytań oraz rozwiązywanie quizów. Wyniki testów potwierdzają poprawność działania głównych funkcjonalności aplikacji.
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nazwa</th>
+      <th>Opis</th>
+      <th>Priorytet</th>
+      <th>Kategoria</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1.A</td>
+      <td>Rejestracja i logowanie użytkownika</td>
+      <td>Umożliwienie użytkownikowi zarejestrowania się i zalogowania w systemie.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>1.B</td>
+      <td>Weryfikacja danych użytkownika</td>
+      <td>Weryfikacja poprawności wprowadzonych danych podczas rejestracji.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>1.C</td>
+      <td>Resetowanie hasła użytkownika</td>
+      <td>Zapewnienie możliwości zresetowania zapomnianego hasła przez użytkownika.</td>
+      <td style="color: orange;">Opcjonalne</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>1.D</td>
+      <td>Wylogowanie użytkownika</td>
+      <td>Umożliwienie użytkownikowi wylogowania się z systemu.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>2.A</td>
+      <td>Rozpoczęcie testów elektronicznych</td>
+      <td>Zapewnienie użytkownikowi możliwości rozpoczęcia testów.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>2.B</td>
+      <td>Tworzenie testów elektronicznych</td>
+      <td>Umożliwienie użytkownikowi tworzenia nowych testów.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>2.C</td>
+      <td>Dodawanie pytań do testów elektronicznych</td>
+      <td>Pozwolenie użytkownikowi na dodawanie pytań do istniejących testów.</td>
+      <td style="color: yellow;">Przydatne</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>2.D</td>
+      <td>Przeglądanie innych quizów</td>
+      <td>Umożliwienie użytkownikowi przeglądania innych dostępnych quizów.</td>
+      <td style="color: yellow;">Przydatne</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>2.E</td>
+      <td>Usuwanie quizów</td>
+      <td>Zapewnienie możliwości usuwania przez użytkownika stworzonych quizów.</td>
+      <td style="color: orange;">Opcjonalne</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>3.A</td>
+      <td>Zapisywanie odpowiedzi użytkownika</td>
+      <td>Zapewnienie możliwości zapisywania odpowiedzi użytkownika w trakcie testu.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>3.B</td>
+      <td>Powrót do poprzednich pytań</td>
+      <td>Umożliwienie użytkownikowi powrotu do poprzednich pytań podczas testu.</td>
+      <td style="color: yellow;">Przydatne</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>3.C</td>
+      <td>Przeglądanie wyników użytkownika</td>
+      <td>Umożliwienie użytkownikowi przeglądania swoich wyników z testów.</td>
+      <td style="color: yellow;">Przydatne</td>
+      <td>Funkcjonalne</td>
+    </tr>
+    <tr>
+      <td>4.A</td>
+      <td>Założenie i przyłączenie bazy danych</td>
+      <td>Utworzenie bazy danych i jej integracja z projektem.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Niefunkcjonalne</td>
+    </tr>
+    <tr>
+      <td>4.B</td>
+      <td>Dostosowanie bazy danych</td>
+      <td>Dostosowanie struktury bazy danych pod potrzeby i wymagania projektu.</td>
+      <td style="color: red;">Wymagane</td>
+      <td>Niefunkcjonalne</td>
+    </tr>
+  </tbody>
+</table>
